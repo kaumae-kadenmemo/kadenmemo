@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>買う前の家電メモ 商品まとめ</title>
+<meta name="claude:search" content="家電アカウント「買う前の家電メモ」が動画で紹介した家電TOP3を、ジャンルごとに並べたスマホ向けの商品まとめページ。商品ごとにAmazonと楽天市場のボタンがあり、押すとそれぞれの商品ページに移動します。リンク集、リンクまとめ、プロフィールリンク用のページです。">
+<meta name="description" content="家電売り場目線で選んだ家電TOP3のまとめ。Amazon・楽天の商品ページへ移動できます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1417);--ink:light-dark(#15191c,#eef2f4);--sub:light-dark(#5b646b,#a7b1b8);
+--band:light-dark(#0b5d63,#0b4a4f);--card:light-dark(#f3f7f7,#182024);--line:light-dark(#dfe7e8,#26323a);
+--amz:#ff9900;--amzink:#111;--rkt:#bf0000;--gold:#e0a400;--silver:#8e9aa3;--bronze:#b8733e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+header{background:var(--band);color:#fff;padding:22px 16px 20px}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+header .wrap{padding:0}
+.pr{display:inline-block;background:#fff;color:var(--band);font-weight:700;font-size:13px;border-radius:4px;padding:1px 8px;margin-bottom:10px}
+h1{font:800 32px/1.15 "M PLUS Rounded 1c",sans-serif;margin:0 0 8px}
+header p{margin:0;font-size:15px;opacity:.92}
+.note{font-size:13px;opacity:.9;margin-top:10px}
+.tip{display:none;background:#fff4d6;color:#4a3800;border-bottom:1px solid #f0d58a;padding:12px 16px;font-size:14px}
+.tip b{display:block;margin-bottom:2px}
+.tip a{display:inline-block;margin-top:8px;background:#4a3800;color:#fff;text-decoration:none;border-radius:8px;padding:8px 12px;font-weight:700}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-size:14px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--card)}
+nav a:focus-visible,.btn:focus-visible{outline:3px solid var(--band);outline-offset:2px}
+html{scroll-padding-top:64px}
+section{padding:22px 0 6px}
+h2{font:800 22px/1.3 "M PLUS Rounded 1c",sans-serif;margin:0 0 12px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+h2 small{font:400 13px "Noto Sans JP",sans-serif;color:var(--sub)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.top{display:flex;gap:12px;align-items:center}
+.rank{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 15px "M PLUS Rounded 1c",sans-serif}
+.r1{background:var(--gold)}.r2{background:var(--silver)}.r3{background:var(--bronze)}.r0{background:var(--band);font-size:12px}
+.name{font-weight:700;line-height:1.35}
+.name span{display:block;font-size:13px;font-weight:400;color:var(--sub)}
+.memo{margin:10px 0 12px;font-size:15px}
+.btns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
+.amz{background:var(--amz);color:var(--amzink)}
+.rkt{background:var(--rkt);color:#fff}
+.off{background:transparent;border:1px dashed var(--line);color:var(--sub);font-weight:400;font-size:14px}
+footer{margin-top:24px;border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color:var(--sub)}
+footer p{margin:0 0 8px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="pr">PR</span>
+<h1>買う前の家電メモ</h1>
+<p>家電売り場で毎日お客さんの相談を受けている目線で選んだ、ジャンル別のおすすめTOP3です。</p>
+<p class="note">ボタンを押すと、Amazonか楽天市場の商品ページに移動します。値段や在庫は移動先でご確認ください。</p>
+</div></header>
+<div class="tip" id="tip"><div class="wrap" style="padding:0">
+<b>アプリの中で開いています</b>
+<span id="tiptext">右上の「…」から「外部ブラウザで開く」を選ぶと、Amazonアプリで商品ページを開きやすくなります。</span>
+<div id="tipbtn"></div>
+</div></div>
+<nav aria-label="ジャンル"><div class="wrap" id="nav"></div></nav>
+<main class="wrap" id="list"><p style="padding:24px 0">読み込み中…</p></main>
+<footer><div class="wrap">
+<p>Amazonのアソシエイトとして、買う前の家電メモは適格販売により収入を得ています。</p>
+<p>このページは楽天アフィリエイトを利用しています。ページ内のリンクから商品が購入されると、買う前の家電メモに紹介料が入ることがあります。</p>
+<p>買う前の家電メモ</p>
+</div></footer>
+<script>
+{
+/* ===== 設定 =====
+   CSV_URL: Googleスプレッドシートの「ウェブに公開」で出したCSVのURL。
+   入れるとシートの内容がそのまま表示されます。空のときは下の DATA を表示します。 */
+const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRKQ22_W4v7zDXIOKSBT0R6U2O2hQ04jqq0AXesQKRQaGzvseBTqAh7tiw52p9t5YeK6JA6JnQGBswm/pub?gid=0&single=true&output=csv';
+
+/* シートの見出し名（この名前の列を読みます） */
+const COL = {posted:'投稿済み', cat:'カテゴリー', maker:'メーカー', model:'型番', amz:'AmazonのURL', rkt:'楽天のURL', memo:'ひとこと'};
+
+/* シートを読めないときに表示する内容（2026年12月23日時点のシート＋楽天の候補ページ） */
+const DATA = [
+ ['加湿器','象印','EE-DG50','https://link.amazon/B08SgJu1M','https://item.rakuten.co.jp/zojirushi-direct/eedf35_ha/','お手入れをラクにしたい人に。フィルターのいらないスチーム式です。'],
+ ['加湿器','ダイニチ','HD-RXT526','https://link.amazon/B08V6sy67','https://item.rakuten.co.jp/yamada-denki/7345535020/','湿度を細かく決めたい人に。5%刻みで設定できます。'],
+ ['加湿器','パナソニック','FE-KX07D','https://link.amazon/B00Ctk7ag','https://item.rakuten.co.jp/r-kojima/4550719418154/','広めの部屋を電気代控えめで潤したい人に。ヒーターレスの気化式です。'],
+ ['ふとん乾燥機','象印','RF-UA10','https://link.amazon/B0fsHoXyO','https://item.rakuten.co.jp/kadecoco/4974305224408/','準備の手間を減らしたい人に。マットもホースもいりません。'],
+ ['ふとん乾燥機','日立','HFK-VS5000','https://link.amazon/B07B5tXv5','https://item.rakuten.co.jp/townland-neo/y-hfk-vs5000-c/','ふとんのニオイも気になる人に。消臭しながら乾かすモードがあります。'],
+ ['ふとん乾燥機','アイリスオーヤマ','JSK-S10','https://link.amazon/B04aRygoN','https://item.rakuten.co.jp/tbox/jsk-s10/','置き場所を取りたくない人に。小さくてもパワーのあるモデルです。'],
+ ['ロボット掃除機','エコバックス','DEEBOT N30 PLUS','https://link.amazon/B09zpIzuG','https://item.rakuten.co.jp/store-ecovacs-japan/ydlx11-35ee/','ゴミ捨てと水拭きまで任せたい人に。ゴミは基地に自動で集まります。'],
+ ['ロボット掃除機','ロボロック','Q7B+','https://link.amazon/B0fTzw4Jz','https://item.rakuten.co.jp/roborockjapandirect/6936905903563/','初めてのロボット掃除機に。吸引力8,000Paで水拭きもできます。'],
+ ['ロボット掃除機','スイッチボット','K11+ Pro','https://link.amazon/B0iicfQP3','https://item.rakuten.co.jp/switchbot/k11-pro/','家具が多い部屋や狭い家に。超小型で吸引力12,000Paです。'],
+ ['電気毛布','パナソニック','DB-U13T','https://link.amazon/B08xq2zQF','https://item.rakuten.co.jp/yamada-denki/7345555011/','布団の中を手軽に温めたい人に。室温センサー付きで丸洗いできます。'],
+ ['電気毛布','椙山紡織','NA-013K','https://link.amazon/B08s8uN7Q','https://item.rakuten.co.jp/d-rise/p000000074697/','掛けても敷いても使いたい人に。188×130cmの日本製です。'],
+ ['電気毛布','パナソニック','DC-H6','https://link.amazon/B0ceq5i33','https://item.rakuten.co.jp/esco/dch6t/','在宅ワークの足元に。電気代は強で1時間約2.3円が目安です。'],
+ ['衣類乾燥除湿機','シャープ','CV-UH160','https://link.amazon/B08KEAJXt','https://item.rakuten.co.jp/enbliss/cv-uh160-w/','冬の部屋干しを早く乾かしたい人に。2つの除湿方式を自動で切り替えます。'],
+ ['衣類乾燥除湿機','パナソニック','F-YEX200D','https://link.amazon/B0hdoJmwv','https://item.rakuten.co.jp/panasonic-store/f-yex200d-w/','家族の洗濯物をまとめて乾かしたい人に。大容量のハイブリッド式です。'],
+ ['衣類乾燥除湿機','パナソニック','F-YEX90D','https://link.amazon/B0hoWFHb9','https://item.rakuten.co.jp/panasonic-store/f-yex90d-w/','置き場所が限られる人に。コンパクトで真下から乾かせます。'],
+ ['スティック掃除機','パナソニック','MC-NX600KM','https://link.amazon/B0a6KvnPC','https://item.rakuten.co.jp/panasonic-store/mc-nx600km-w/','ゴミ捨ての手間を減らしたい人に。ゴミ捨ては約3.5か月に1回が目安です。'],
+ ['セラミックヒーター','シャープ','HX-TK12','https://link.amazon/B07MVkRD8','https://item.rakuten.co.jp/menet/hx-tk12-w/','脱衣所や足元を温めながら加湿もしたい人に。'],
+ ['セラミックヒーター','パナソニック','DS-FWX1201','https://link.amazon/B0dVcqBzF','https://item.rakuten.co.jp/panasonic-store/ds-fwx1201-w/','一年中使いたい人に。冬は温風、夏は涼風が出ます。'],
+ ['セラミックヒーター','山善','DSF-SP12','https://link.amazon/B0hj8r8KS','','すき間に置きたい人に。薄さ11cmで人感センサー付きです。']
+].map(r=>({cat:r[0],maker:r[1],model:r[2],amz:r[3],rkt:r[4],memo:r[5]}));
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl=(u,hosts)=>{try{const x=new URL(u);return x.protocol==='https:'&&hosts.some(h=>x.hostname===h||x.hostname.endsWith('.'+h))}catch(e){return false}};
+const AMZ=['link.amazon','amzn.to','amzn.asia','amazon.co.jp'];
+const RKT=['rakuten.co.jp','hb.afl.rakuten.co.jp','a.r10.to'];
+
+function parseCSV(t){const rows=[];let row=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];
+ if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+ else if(c==='"')q=true;else if(c===','){row.push(f);f=''}else if(c==='\n'){row.push(f);rows.push(row);row=[];f=''}else if(c!=='\r')f+=c}
+ if(f||row.length){row.push(f);rows.push(row)}return rows}
+
+function fromCSV(t){const [h,...rows]=parseCSV(t);const idx={};for(const k in COL)idx[k]=h.findIndex(x=>x.trim()===COL[k]);
+ return rows.map(r=>{const o={};for(const k in idx)o[k]=idx[k]>=0?(r[idx[k]]||'').trim():'';return o}).filter(o=>o.cat&&o.model&&o.amz)}
+
+function render(items){
+ const cats=[];for(const it of items){if(!cats.includes(it.cat))cats.push(it.cat)}
+ cats.reverse(); /* 新しく足したジャンルを上に */
+ document.getElementById('nav').innerHTML=cats.map((c,i)=>`<a href="#g${i}">${esc(c)}</a>`).join('');
+ document.getElementById('list').innerHTML=cats.map((c,i)=>{
+  const list=items.filter(x=>x.cat===c);const one=list.length===1;
+  return `<section id="g${i}"><h2>${esc(c)}<small>${one?'おすすめ':'買うならどれ？TOP3'}</small></h2>`+
+  list.map((x,n)=>{
+   const a=okUrl(x.amz,AMZ)?`<a class="btn amz" href="${esc(x.amz)}" target="_blank" rel="sponsored noopener">Amazonで見る</a>`:`<span class="btn off">Amazon 準備中</span>`;
+   const r=okUrl(x.rkt,RKT)?`<a class="btn rkt" href="${esc(x.rkt)}" target="_blank" rel="sponsored noopener">楽天で見る</a>`:`<span class="btn off">楽天 準備中</span>`;
+   const rk=one?'<div class="rank r0">PICK</div>':`<div class="rank r${Math.min(n+1,3)}">${n+1}位</div>`;
+   return `<div class="item"><div class="top">${rk}<div class="name">${esc(x.maker)} ${esc(x.model)}</div></div>`+
+   (x.memo?`<p class="memo">${esc(x.memo)}</p>`:'<div style="height:12px"></div>')+`<div class="btns">${a}${r}</div></div>`}).join('')+`</section>`}).join('');
+}
+
+/* Instagram・TikTok・LINEなどのアプリ内ブラウザでは、外部ブラウザで開く案内を出す */
+const ua=navigator.userAgent||'';
+if(/Instagram|FBAN|FBAV|musical_ly|TikTok|Bytedance|Line\//i.test(ua)){
+ document.getElementById('tip').style.display='block';
+ if(/Android/i.test(ua)){
+  const u=location.href.replace(/^https?:\/\//,'');
+  document.getElementById('tiptext').textContent='下のボタンでChromeに切り替えると、Amazonアプリで商品ページを開きやすくなります。';
+  document.getElementById('tipbtn').innerHTML=`<a href="intent://${esc(u)}#Intent;scheme=https;package=com.android.chrome;end">Chromeで開く</a>`;
+ }
+}
+
+if(CSV_URL){
+ fetch(CSV_URL,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const it=fromCSV(t);render(it.length?it:DATA)}).catch(()=>render(DATA));
+}else render(DATA);
+}
+</script>
+</body>
+</html>
